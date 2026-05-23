@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>JwtAuthServer</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    No auth library dependencies on purpose. The JWT signing in Program.cs uses
+    only what ships in the BCL: System.Security.Cryptography.HMACSHA256,
+    System.Text.Json, and System.Convert. The whole point of this lab is to see
+    what the framework would otherwise hide.
+  -->
+
+</Project>

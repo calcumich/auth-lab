@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+out/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# Rider
+_ReSharper*/
+*.DotSettings.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local-only secrets overrides (the dev secret files we ship are intentionally checked in)
+appsettings.Local.json
+appsettings.*.Local.json
